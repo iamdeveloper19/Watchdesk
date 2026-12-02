@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#F7F5F0] text-[#1E1B18] antialiased min-h-screen selection:bg-amber-200 selection:text-stone-900;
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+}
+
+/* Warm Cabinet Wooden Enclosure */
+.watchdesk-cabinet {
+  background: #362419;
+  box-shadow: 
+    0 20px 40px -15px rgba(54, 36, 25, 0.45),
+    inset 0 2px 4px rgba(255, 255, 255, 0.08),
+    inset 0 -4px 8px rgba(0, 0, 0, 0.6);
+}
+
+.drawer-card {
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.drawer-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px -5px rgba(54, 36, 25, 0.15), 0 2px 6px -1px rgba(54, 36, 25, 0.08);
+}
+
+/* Smooth custom scrollbar for warm aesthetic */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 105, 90, 0.2);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 105, 90, 0.4);
+}
